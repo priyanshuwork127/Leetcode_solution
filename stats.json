@@ -410,13 +410,19 @@
     },
     "0230-kth-smallest-element-in-a-bst": {
       "difficulty": "Medium",
-      "solvedAt": "2026-11-27T09:15:06.679Z",
       "lang": "cpp",
+      "solvedAt": "2026-11-27T09:15:06.679Z",
       "title": "Kth Smallest Element in a BST"
+    },
+    "4483-time-needed-to-receive-candy": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-05T14:52:28.699Z",
+      "lang": "cpp",
+      "title": "Time Needed to Receive Candy"
     }
   },
-  "solved": 69,
+  "solved": 70,
   "easy": 36,
-  "medium": 33,
+  "medium": 34,
   "hard": 0
 }
