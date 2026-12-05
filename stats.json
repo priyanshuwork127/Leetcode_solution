@@ -416,13 +416,19 @@
     },
     "4483-time-needed-to-receive-candy": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-05T14:52:28.699Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-05T14:52:28.699Z",
       "title": "Time Needed to Receive Candy"
+    },
+    "4492-decrypt-the-message": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-05T15:30:08.656Z",
+      "lang": "cpp",
+      "title": "Decrypt the Message"
     }
   },
-  "solved": 70,
+  "solved": 71,
   "easy": 36,
-  "medium": 34,
+  "medium": 35,
   "hard": 0
 }
