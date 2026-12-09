@@ -422,13 +422,19 @@
     },
     "4492-decrypt-the-message": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-05T15:30:08.656Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-05T15:30:08.656Z",
       "title": "Decrypt the Message"
+    },
+    "0257-binary-tree-paths": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-09T15:29:58.624Z",
+      "lang": "cpp",
+      "title": "Binary Tree Paths"
     }
   },
-  "solved": 71,
-  "easy": 36,
+  "solved": 72,
+  "easy": 37,
   "medium": 35,
   "hard": 0
 }
