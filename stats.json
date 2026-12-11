@@ -434,13 +434,19 @@
     },
     "1030-smallest-string-starting-from-leaf": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-09T15:41:56.030Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-09T15:41:56.030Z",
       "title": "Smallest String Starting From Leaf"
+    },
+    "1116-maximum-level-sum-of-a-binary-tree": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-11T03:57:09.341Z",
+      "lang": "cpp",
+      "title": "Maximum Level Sum of a Binary Tree"
     }
   },
-  "solved": 73,
+  "solved": 74,
   "easy": 37,
-  "medium": 36,
+  "medium": 37,
   "hard": 0
 }
