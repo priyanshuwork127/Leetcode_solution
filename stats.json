@@ -440,13 +440,19 @@
     },
     "1116-maximum-level-sum-of-a-binary-tree": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-11T03:57:09.341Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-11T03:57:09.341Z",
       "title": "Maximum Level Sum of a Binary Tree"
+    },
+    "1254-deepest-leaves-sum": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-12T17:08:18.296Z",
+      "lang": "cpp",
+      "title": "Deepest Leaves Sum"
     }
   },
-  "solved": 74,
+  "solved": 75,
   "easy": 37,
-  "medium": 37,
+  "medium": 38,
   "hard": 0
 }
