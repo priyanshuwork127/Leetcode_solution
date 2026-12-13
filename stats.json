@@ -446,13 +446,19 @@
     },
     "1254-deepest-leaves-sum": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-12T17:08:18.296Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-12T17:08:18.296Z",
       "title": "Deepest Leaves Sum"
+    },
+    "4491-count-pairs-with-equal-digit-sum-and-index-gap": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-13T03:00:20.317Z",
+      "lang": "cpp",
+      "title": "Count Pairs With Equal Digit Sum and Index Gap"
     }
   },
-  "solved": 75,
+  "solved": 76,
   "easy": 37,
-  "medium": 38,
+  "medium": 39,
   "hard": 0
 }
