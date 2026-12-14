@@ -452,13 +452,19 @@
     },
     "4491-count-pairs-with-equal-digit-sum-and-index-gap": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-13T03:00:20.317Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-13T03:00:20.317Z",
       "title": "Count Pairs With Equal Digit Sum and Index Gap"
+    },
+    "0739-daily-temperatures": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-14T12:45:22.731Z",
+      "lang": "cpp",
+      "title": "Daily Temperatures"
     }
   },
-  "solved": 76,
+  "solved": 77,
   "easy": 37,
-  "medium": 39,
+  "medium": 40,
   "hard": 0
 }
