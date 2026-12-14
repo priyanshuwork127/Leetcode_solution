@@ -458,13 +458,19 @@
     },
     "0739-daily-temperatures": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-14T12:45:22.731Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T12:45:22.731Z",
       "title": "Daily Temperatures"
+    },
+    "0402-remove-k-digits": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-14T13:47:12.354Z",
+      "lang": "cpp",
+      "title": "Remove K Digits"
     }
   },
-  "solved": 77,
+  "solved": 78,
   "easy": 37,
-  "medium": 40,
+  "medium": 41,
   "hard": 0
 }
