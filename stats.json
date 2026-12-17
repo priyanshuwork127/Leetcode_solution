@@ -464,13 +464,19 @@
     },
     "0402-remove-k-digits": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-14T13:47:12.354Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T13:47:12.354Z",
       "title": "Remove K Digits"
+    },
+    "0113-path-sum-ii": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-17T17:05:05.673Z",
+      "lang": "cpp",
+      "title": "Path Sum II"
     }
   },
-  "solved": 78,
+  "solved": 79,
   "easy": 37,
-  "medium": 41,
+  "medium": 42,
   "hard": 0
 }
