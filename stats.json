@@ -470,13 +470,19 @@
     },
     "0113-path-sum-ii": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-17T17:05:05.673Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-17T17:05:05.673Z",
       "title": "Path Sum II"
+    },
+    "0055-jump-game": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-18T09:10:58.356Z",
+      "lang": "cpp",
+      "title": "Jump Game"
     }
   },
-  "solved": 79,
+  "solved": 80,
   "easy": 37,
-  "medium": 42,
+  "medium": 43,
   "hard": 0
 }
