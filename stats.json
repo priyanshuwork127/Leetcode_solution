@@ -476,13 +476,19 @@
     },
     "0055-jump-game": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-18T09:10:58.356Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-18T09:10:58.356Z",
       "title": "Jump Game"
+    },
+    "4502-sum-of-subarray-extremum-ratios-i": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-19T14:40:52.941Z",
+      "lang": "cpp",
+      "title": "Sum of Subarray Extremum Ratios I"
     }
   },
-  "solved": 80,
-  "easy": 37,
+  "solved": 81,
+  "easy": 38,
   "medium": 43,
   "hard": 0
 }
