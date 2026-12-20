@@ -488,13 +488,19 @@
     },
     "4489-count-subarrays-with-exactly-two-equal-endpoints": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-19T14:51:38.070Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-19T14:51:38.070Z",
       "title": "Count Subarrays With Exactly Two Equal Endpoints"
+    },
+    "2227-sum-of-subarray-ranges": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-20T17:31:54.708Z",
+      "lang": "cpp",
+      "title": "Sum of Subarray Ranges"
     }
   },
-  "solved": 82,
+  "solved": 83,
   "easy": 38,
-  "medium": 44,
+  "medium": 45,
   "hard": 0
 }
