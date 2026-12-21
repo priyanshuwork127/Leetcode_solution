@@ -494,13 +494,19 @@
     },
     "2227-sum-of-subarray-ranges": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-20T17:31:54.708Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-20T17:31:54.708Z",
       "title": "Sum of Subarray Ranges"
+    },
+    "0292-nim-game": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-21T16:12:50.624Z",
+      "lang": "cpp",
+      "title": "Nim Game"
     }
   },
-  "solved": 83,
-  "easy": 38,
+  "solved": 84,
+  "easy": 39,
   "medium": 45,
   "hard": 0
 }
