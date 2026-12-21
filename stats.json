@@ -500,13 +500,19 @@
     },
     "0292-nim-game": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-21T16:12:50.624Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-21T16:12:50.624Z",
       "title": "Nim Game"
+    },
+    "0319-bulb-switcher": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-21T16:14:06.609Z",
+      "lang": "cpp",
+      "title": "Bulb Switcher"
     }
   },
-  "solved": 84,
+  "solved": 85,
   "easy": 39,
-  "medium": 45,
+  "medium": 46,
   "hard": 0
 }
