@@ -512,13 +512,19 @@
     },
     "3871-minimum-deletions-for-at-most-k-distinct-characters": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-22T16:50:39.621Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-22T16:50:39.621Z",
       "title": "Minimum Deletions for At Most K Distinct Characters"
+    },
+    "1731-even-odd-tree": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-24T10:25:11.727Z",
+      "lang": "cpp",
+      "title": "Even Odd Tree"
     }
   },
-  "solved": 86,
+  "solved": 87,
   "easy": 40,
-  "medium": 46,
+  "medium": 47,
   "hard": 0
 }
