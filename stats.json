@@ -518,13 +518,19 @@
     },
     "1731-even-odd-tree": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-24T10:31:10.679Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-24T10:31:10.679Z",
       "title": "Even Odd Tree"
+    },
+    "0969-number-of-recent-calls": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-26T18:28:24.884Z",
+      "lang": "cpp",
+      "title": "Number of Recent Calls"
     }
   },
-  "solved": 87,
-  "easy": 40,
+  "solved": 88,
+  "easy": 41,
   "medium": 47,
   "hard": 0
 }
