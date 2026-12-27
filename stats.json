@@ -524,13 +524,19 @@
     },
     "0969-number-of-recent-calls": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-26T18:28:24.884Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-26T18:28:24.884Z",
       "title": "Number of Recent Calls"
+    },
+    "4275-traffic-signal-color": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-27T17:35:59.594Z",
+      "lang": "cpp",
+      "title": "Traffic Signal Color"
     }
   },
-  "solved": 88,
-  "easy": 41,
+  "solved": 89,
+  "easy": 42,
   "medium": 47,
   "hard": 0
 }
